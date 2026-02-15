@@ -1,5 +1,5 @@
 Welcome to the kigo-gui-framework18 wiki! Kigo is a wonderful GUI library with many features that, I think, make it desktop class. But lets rundown the basics, shall we?
-1. Initializing an app in it
+1. Initializing an app in it. 
 To initialize, we need to type in this code:
 
 def main():
